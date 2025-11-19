@@ -1,0 +1,17 @@
+input: data/sample_c4.csv
+
+grid:
+  pitch: 150.0
+  # pitch_x: 150.0
+  # pitch_y: 150.0
+  x0: 0.0
+  y0: 0.0
+  flip_y: true   # face-down view: true, face-up: false
+
+output:
+  xlsx: out/sample_grid.xlsx
+  png: out/sample_plot.png
+
+collision:
+  mode: join
+  sep: "|"
